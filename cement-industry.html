@@ -113,6 +113,26 @@
   </style>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@6.15.0/css/flag-icons.min.css">
   <script src="interactions.js" defer></script>
+  <style id="ind-details-css">
+    .ind-details { padding: 4.5rem 0; background: #fff; }
+    .ind-details .container { max-width: 960px; }
+    .ind-details h2 { margin: 3rem 0 1rem; font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+    .ind-details h2:first-child { margin-top: 0; }
+    .ind-details p { color: var(--color-grey, #5b6b7c); line-height: 1.85; margin: 0 0 1rem; }
+    .ind-apps { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: .85rem; }
+    .ind-apps li { position: relative; padding: 1rem 1.25rem 1rem 3rem; background: #f4f7fb; border-radius: 12px; line-height: 1.7; color: var(--color-grey, #5b6b7c); }
+    .ind-apps li::before { content: "✓"; position: absolute; left: 1.1rem; top: 1rem; color: #0056a4; font-weight: 800; }
+    .ind-apps strong { color: #0b1a2e; }
+    .ind-faq details { border: 1px solid rgba(0,86,164,.15); border-radius: 12px; margin-bottom: .75rem; background: #fff; }
+    .ind-faq summary { cursor: pointer; padding: 1rem 1.25rem; font-weight: 700; color: #0b1a2e; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .ind-faq summary::-webkit-details-marker { display: none; }
+    .ind-faq summary::after { content: "+"; font-size: 1.4rem; color: #0056a4; line-height: 1; }
+    .ind-faq details[open] summary::after { content: "−"; }
+    .ind-faq details p { padding: 0 1.25rem 1.15rem; margin: 0; }
+    .ind-more { display: inline-block; margin-top: .5rem; font-weight: 700; color: #0056a4; text-decoration: none; }
+    .ind-more:hover { text-decoration: underline; }
+    @media (max-width: 640px) { .ind-details { padding: 3rem 0; } }
+  </style>
 </head>
 <body>
 
@@ -286,6 +306,29 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- Industry details: applications, selection guide, FAQ -->
+<section class="ind-details">
+  <div class="container">
+    <h2 data-i18n="ind-apps-h2">Where Chains Are Used</h2>
+    <p data-i18n="cem-ind-apps-intro">Cement plants run around the clock, and a stopped elevator or feeder is costly. Chains face abrasive dust, heat and heavy loads, so material, heat treatment and the precision of every link matter. These are the main places where our chains work:</p>
+    <ul class="ind-apps">
+        <li data-i18n="cem-ind-app-1"><strong>Bucket elevators</strong> – lift raw meal, clinker and cement vertically with high shock and wear.</li>
+        <li data-i18n="cem-ind-app-2"><strong>Apron feeders and apron conveyors</strong> – carry heavy, abrasive limestone and clinker from the crusher.</li>
+        <li data-i18n="cem-ind-app-3"><strong>Reclaimers and hoisters</strong> – handle stockpile and bulk material under heavy load.</li>
+        <li data-i18n="cem-ind-app-4"><strong>Drag chain conveyors</strong> – move powdery material such as cement and raw meal in enclosed troughs.</li>
+    </ul>
+    <h2 data-i18n="ind-choose-h2">Choosing the Right Chain</h2>
+    <p data-i18n="cem-ind-choose">Send us the equipment type, the chain number or pitch and a photo of the old chain. We will match it to a catalog model, advise on attachments and sprockets, and prepare a quotation. Our technical team also offers specification consultations for new equipment and upgrades.</p>
+    <a class="ind-more" href="cement-chains.html" data-i18n="ind-view-chains">View the chain catalog →</a>
+    <h2 data-i18n="ind-faq-h2">Frequently Asked Questions</h2>
+    <div class="ind-faq">
+      <details><summary data-i18n="cem-ind-q1">Which chains are used in a cement plant?</summary><p data-i18n="cem-ind-a1">Bucket elevators, apron feeders, reclaimers and drag conveyors each use chains designed for their load and wear conditions, such as bucket elevator, apron and drag chains.</p></details>
+      <details><summary data-i18n="cem-ind-q2">What makes cement plant chains wear out?</summary><p data-i18n="cem-ind-a2">Abrasive dust, heat and heavy shock loads wear pins, bushes and plates. Correct lubrication, tension and matched sprockets help extend chain life.</p></details>
+      <details><summary data-i18n="cem-ind-q3">Do you offer technical consultation?</summary><p data-i18n="cem-ind-a3">Yes. Our team offers specification consultations. Send your equipment type and chain details, and we will recommend a suitable chain.</p></details>
+    </div>
   </div>
 </section>
 

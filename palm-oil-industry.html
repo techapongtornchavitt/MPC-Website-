@@ -113,6 +113,26 @@
   </style>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@6.15.0/css/flag-icons.min.css">
   <script src="interactions.js" defer></script>
+  <style id="ind-details-css">
+    .ind-details { padding: 4.5rem 0; background: #fff; }
+    .ind-details .container { max-width: 960px; }
+    .ind-details h2 { margin: 3rem 0 1rem; font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+    .ind-details h2:first-child { margin-top: 0; }
+    .ind-details p { color: var(--color-grey, #5b6b7c); line-height: 1.85; margin: 0 0 1rem; }
+    .ind-apps { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: .85rem; }
+    .ind-apps li { position: relative; padding: 1rem 1.25rem 1rem 3rem; background: #f4f7fb; border-radius: 12px; line-height: 1.7; color: var(--color-grey, #5b6b7c); }
+    .ind-apps li::before { content: "✓"; position: absolute; left: 1.1rem; top: 1rem; color: #0056a4; font-weight: 800; }
+    .ind-apps strong { color: #0b1a2e; }
+    .ind-faq details { border: 1px solid rgba(0,86,164,.15); border-radius: 12px; margin-bottom: .75rem; background: #fff; }
+    .ind-faq summary { cursor: pointer; padding: 1rem 1.25rem; font-weight: 700; color: #0b1a2e; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .ind-faq summary::-webkit-details-marker { display: none; }
+    .ind-faq summary::after { content: "+"; font-size: 1.4rem; color: #0056a4; line-height: 1; }
+    .ind-faq details[open] summary::after { content: "−"; }
+    .ind-faq details p { padding: 0 1.25rem 1.15rem; margin: 0; }
+    .ind-more { display: inline-block; margin-top: .5rem; font-weight: 700; color: #0056a4; text-decoration: none; }
+    .ind-more:hover { text-decoration: underline; }
+    @media (max-width: 640px) { .ind-details { padding: 3rem 0; } }
+  </style>
 </head>
 <body>
 
@@ -286,6 +306,29 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- Industry details: applications, selection guide, FAQ -->
+<section class="ind-details">
+  <div class="container">
+    <h2 data-i18n="ind-apps-h2">Where Chains Are Used</h2>
+    <p data-i18n="palm-ind-apps-intro">Palm oil mills run day and night through the harvest season in a hot, wet and oily environment. Chains carry heavy bunches and abrasive fibre under constant shock load, so one worn chain can stop the whole line. These are the main places where our chains work:</p>
+    <ul class="ind-apps">
+        <li data-i18n="palm-ind-app-1"><strong>FFB conveyors</strong> – move fresh fruit bunches from the loading ramp to the sterilizers.</li>
+        <li data-i18n="palm-ind-app-2"><strong>Fruit and bunch elevators</strong> – lift sterilized bunches and loose fruit to the thresher and digester.</li>
+        <li data-i18n="palm-ind-app-3"><strong>Empty bunch and press-cake conveyors</strong> – carry heavy, wet, abrasive material that wears pins and plates quickly.</li>
+        <li data-i18n="palm-ind-app-4"><strong>Nut, kernel and fibre conveyors</strong> – run continuously along the process line.</li>
+    </ul>
+    <h2 data-i18n="ind-choose-h2">Choosing the Right Chain</h2>
+    <p data-i18n="palm-ind-choose">Start with the chain number or pitch printed on the old chain, the working load and the attachment type. If you do not have these details, send us a photo of the old chain, the equipment type and the mill capacity. Our team will match it to a catalog model, advise on sprockets and connecting links, and prepare a quotation.</p>
+    <a class="ind-more" href="palm-oil-chains.html" data-i18n="ind-view-chains">View the chain catalog →</a>
+    <h2 data-i18n="ind-faq-h2">Frequently Asked Questions</h2>
+    <div class="ind-faq">
+      <details><summary data-i18n="palm-ind-q1">Which chains are used in a palm oil mill?</summary><p data-i18n="palm-ind-a1">FFB conveyors, fruit elevators and bunch conveyors typically use hollow pin or solid pin chains with attachments, while straight plate chains are used for conveying duty.</p></details>
+      <details><summary data-i18n="palm-ind-q2">Why do palm oil mill chains wear out quickly?</summary><p data-i18n="palm-ind-a2">They carry heavy, wet and abrasive material for long hours in the harvest season. Regular lubrication, correct chain tension and sprocket checks help extend chain life.</p></details>
+      <details><summary data-i18n="palm-ind-q3">Can you supply replacement chains quickly?</summary><p data-i18n="palm-ind-a3">Send us the chain number or a photo of the old chain. We deliver across Thailand and Southeast Asia and will confirm stock and lead time in your quotation.</p></details>
+    </div>
   </div>
 </section>
 

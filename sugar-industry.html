@@ -113,6 +113,26 @@
   </style>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@6.15.0/css/flag-icons.min.css">
   <script src="interactions.js" defer></script>
+  <style id="ind-details-css">
+    .ind-details { padding: 4.5rem 0; background: #fff; }
+    .ind-details .container { max-width: 960px; }
+    .ind-details h2 { margin: 3rem 0 1rem; font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+    .ind-details h2:first-child { margin-top: 0; }
+    .ind-details p { color: var(--color-grey, #5b6b7c); line-height: 1.85; margin: 0 0 1rem; }
+    .ind-apps { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: .85rem; }
+    .ind-apps li { position: relative; padding: 1rem 1.25rem 1rem 3rem; background: #f4f7fb; border-radius: 12px; line-height: 1.7; color: var(--color-grey, #5b6b7c); }
+    .ind-apps li::before { content: "✓"; position: absolute; left: 1.1rem; top: 1rem; color: #0056a4; font-weight: 800; }
+    .ind-apps strong { color: #0b1a2e; }
+    .ind-faq details { border: 1px solid rgba(0,86,164,.15); border-radius: 12px; margin-bottom: .75rem; background: #fff; }
+    .ind-faq summary { cursor: pointer; padding: 1rem 1.25rem; font-weight: 700; color: #0b1a2e; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .ind-faq summary::-webkit-details-marker { display: none; }
+    .ind-faq summary::after { content: "+"; font-size: 1.4rem; color: #0056a4; line-height: 1; }
+    .ind-faq details[open] summary::after { content: "−"; }
+    .ind-faq details p { padding: 0 1.25rem 1.15rem; margin: 0; }
+    .ind-more { display: inline-block; margin-top: .5rem; font-weight: 700; color: #0056a4; text-decoration: none; }
+    .ind-more:hover { text-decoration: underline; }
+    @media (max-width: 640px) { .ind-details { padding: 3rem 0; } }
+  </style>
 </head>
 <body>
 
@@ -286,6 +306,29 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- Industry details: applications, selection guide, FAQ -->
+<section class="ind-details">
+  <div class="container">
+    <h2 data-i18n="ind-apps-h2">Where Chains Are Used</h2>
+    <p data-i18n="sug-ind-apps-intro">Sugar mills crush cane in a short, intense season, so a breakdown on the cane carrier or mill feed line can stop the whole factory. Chains work under heavy loads, shock from cane and dirt, and wet, sugary conditions. These are the main places where our chains work:</p>
+    <ul class="ind-apps">
+        <li data-i18n="sug-ind-app-1"><strong>Cane carriers</strong> – heavy-duty chains that move whole cane from the unloading area to the knives and shredder.</li>
+        <li data-i18n="sug-ind-app-2"><strong>Feeder tables and cane elevators</strong> – lift and level the cane before it enters the mills.</li>
+        <li data-i18n="sug-ind-app-3"><strong>Bagasse carriers</strong> – move abrasive fibre from the last mill to the boilers or storage.</li>
+        <li data-i18n="sug-ind-app-4"><strong>Sugar elevators and conveyors</strong> – carry raw and refined sugar through the process house and packing line.</li>
+    </ul>
+    <h2 data-i18n="ind-choose-h2">Choosing the Right Chain</h2>
+    <p data-i18n="sug-ind-choose">Tell us the carrier or conveyor type, its width, speed and load, together with the chain number or a photo of the old chain. We will match it to a catalog model, suggest attachments and sprockets, and prepare a quotation. Planning your spare chains before the crushing season helps avoid downtime.</p>
+    <a class="ind-more" href="sugar-mill-chains.html" data-i18n="ind-view-chains">View the chain catalog →</a>
+    <h2 data-i18n="ind-faq-h2">Frequently Asked Questions</h2>
+    <div class="ind-faq">
+      <details><summary data-i18n="sug-ind-q1">What chains does a sugar mill use?</summary><p data-i18n="sug-ind-a1">Cane carriers and feeder tables use heavy-duty bushed or roller chains with attachments. Bagasse and sugar conveyors use lighter conveyor chains suited to each duty.</p></details>
+      <details><summary data-i18n="sug-ind-q2">How can chain life be extended during the crushing season?</summary><p data-i18n="sug-ind-a2">Keep chains lubricated and free of cane debris, check chain tension and wear at regular intervals, and replace worn sprockets together with the chain.</p></details>
+      <details><summary data-i18n="sug-ind-q3">Can you help before the milling season starts?</summary><p data-i18n="sug-ind-a3">Yes. Contact us early to review your chain list, check stock and plan delivery before crushing begins.</p></details>
+    </div>
   </div>
 </section>
 
